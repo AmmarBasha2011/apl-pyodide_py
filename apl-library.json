@@ -1,20 +1,20 @@
 {
-  "name": "pyodide_py",
-  "package": "pyodide-py",
-  "version": "1.0.0",
-  "title": "مكتبة pyodide_py — مكتبة pyodide للغة APL للغة APL",
-  "description": "مكتبة pyodide للغة APL. كلمات عربية للغة APL تلف حزمة pyodide.",
-  "entry": "pyodide_py_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyodide-py"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyodide_py"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyodide_py"
+ "name": "pyodide_py",
+ "package": "pyodide-py",
+ "version": "1.0.0",
+ "title": "مكتبة pyodide_py للغة APL",
+ "description": "مكتبة pyodide للغة APL. كلمات عربية للغة APL تلف حزمة pyodide.",
+ "entry": "pyodide_py_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyodide-py"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyodide_py"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyodide_py"
 }
